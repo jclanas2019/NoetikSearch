@@ -1,0 +1,11 @@
+/Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/deps/crunchy-75d2d323cc2d4906.d: /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crunchy-0.2.4/src/lib.rs /Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/build/crunchy-3957fb37ce1b36de/out/lib.rs
+
+/Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/deps/libcrunchy-75d2d323cc2d4906.rlib: /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crunchy-0.2.4/src/lib.rs /Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/build/crunchy-3957fb37ce1b36de/out/lib.rs
+
+/Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/deps/libcrunchy-75d2d323cc2d4906.rmeta: /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crunchy-0.2.4/src/lib.rs /Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/build/crunchy-3957fb37ce1b36de/out/lib.rs
+
+/Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crunchy-0.2.4/src/lib.rs:
+/Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/build/crunchy-3957fb37ce1b36de/out/lib.rs:
+
+# env-dep:CRUNCHY_LIB_SUFFIX=/lib.rs
+# env-dep:OUT_DIR=/Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/build/crunchy-3957fb37ce1b36de/out

@@ -1,0 +1,2 @@
+fn(axum::extract::State<Arc<AppState>>, axum::Json<SearchRequest>) -> impl Future<Output = Result<axum::Json<models::SearchResponse>, NoetikError>> {search}
+fn(axum::extract::State<Arc<AppState>>, axum::Json<SearchRequest>) -> impl Future<Output = Result<axum::Json<models::SearchResponse>, NoetikError>> {search}: Handler<_, _, _>

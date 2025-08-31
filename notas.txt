@@ -1,0 +1,51 @@
+curl -s -X POST http://localhost:8080/fragment \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Rust previene errores de memoria y race conditions en tiempo de compilación", "embedding": null, "metadata": {"tema": "seguridad"}}' | jq .id
+
+curl -s -X POST http://localhost:8080/fragment \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Los modelos de deep learning necesitan GPUs para entrenar eficientemente", "embedding": null, "metadata": {"tema": "performance"}}' | jq .id
+
+curl -s -X POST http://localhost:8080/fragment \
+  -H "Content-Type: application/json" \
+  -d '{"text": "React hooks simplifican el manejo de estado en componentes funcionales", "embedding": null, "metadata": {"tema": "frontend"}}' | jq .id
+
+  # Buscar conceptos relacionados sin usar palabras exactas
+curl -s -X POST http://localhost:8080/search \
+  -H "Content-Type: application/json" \
+  -d '{"text": "prevenir bugs memoria", "limit": 3, "search_type": "auto", "rewrite_query": false}' | jq -r '.results[] | "\(.score | tostring): \(.fragment.text)"'
+
+# Buscar por conceptos técnicos
+curl -s -X POST http://localhost:8080/search \
+  -H "Content-Type: application/json" \
+  -d '{"text": "aceleración GPU entrenamiento", "limit": 3, "search_type": "dense", "rewrite_query": false}' | jq -r '.results[] | "\(.fragment.text)"'
+
+# Buscar patrones de código
+curl -s -X POST http://localhost:8080/search \
+  -H "Content-Type: application/json" \
+  -d '{"text": "estado componentes modernos", "limit": 3, "search_type": "hybrid", "rewrite_query": false}' | jq -r '.results[] | "\(.fragment.text)"'
+
+  curl -s -X POST http://localhost:8080/fragment \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Docker containers aíslan aplicaciones y sus dependencias", "embedding": null, "metadata": {"tema": "devops"}}' | jq .id
+
+curl -s -X POST http://localhost:8080/fragment \
+  -H "Content-Type: application/json" \
+  -d '{"text": "PostgreSQL ofrece transacciones ACID y consultas complejas", "embedding": null, "metadata": {"tema": "database"}}' | jq .id
+
+  # Buscar por conceptos, no palabras exactas
+curl -s -X POST http://localhost:8080/search \
+  -H "Content-Type: application/json" \
+  -d '{"text": "aislamiento aplicaciones", "limit": 5, "search_type": "auto", "rewrite_query": false}' | jq -r '.results[] | "\(.score): \(.fragment.text)"'
+
+# Buscar soluciones a problemas
+curl -s -X POST http://localhost:8080/search \
+  -H "Content-Type: application/json" \
+  -d '{"text": "evitar errores concurrencia", "limit": 3, "search_type": "dense", "rewrite_query": false}' | jq -r '.results[] | .fragment.text'
+
+# Comparar tipos de búsqueda
+curl -s -X POST http://localhost:8080/search \
+  -H "Content-Type: application/json" \
+  -d '{"text": "base datos transacciones", "limit": 3, "search_type": "sparse", "rewrite_query": false}' | jq '.results[].fragment.text'
+
+  

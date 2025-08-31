@@ -1,0 +1,2 @@
+fn(axum::extract::State<Arc<AppState>>, axum::Json<Document>) -> impl Future<Output = Result<axum::Json<Document>, NoetikError>> {add_document}
+fn(axum::extract::State<Arc<AppState>>, axum::Json<Document>) -> impl Future<Output = Result<axum::Json<Document>, NoetikError>> {add_document}: Handler<_, _, _>

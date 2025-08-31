@@ -1,0 +1,10 @@
+/Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/deps/arraydeque-c1bfb329b174ac8e.d: /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/lib.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/behavior.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/error.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/range.rs
+
+/Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/deps/libarraydeque-c1bfb329b174ac8e.rlib: /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/lib.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/behavior.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/error.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/range.rs
+
+/Users/juancarloslanasocampo/Documents/2-lab-ai/noetik_search/target/debug/deps/libarraydeque-c1bfb329b174ac8e.rmeta: /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/lib.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/behavior.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/error.rs /Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/range.rs
+
+/Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/lib.rs:
+/Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/behavior.rs:
+/Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/error.rs:
+/Users/juancarloslanasocampo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arraydeque-0.5.1/src/range.rs:
